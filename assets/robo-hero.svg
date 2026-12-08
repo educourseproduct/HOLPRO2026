@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="440" viewBox="0 0 380 440">
+  <defs>
+    <radialGradient id="helm" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#FF9BD2"/><stop offset="0.55" stop-color="#F15BB5"/><stop offset="1" stop-color="#9B2C7A"/></radialGradient>
+    <linearGradient id="visor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A1A5E"/><stop offset="1" stop-color="#0E0726"/></linearGradient>
+    <radialGradient id="badan" cx="0.35" cy="0.25" r="0.9"><stop offset="0" stop-color="#8CF2FF"/><stop offset="0.5" stop-color="#00BBF9"/><stop offset="1" stop-color="#0A6FA8"/></radialGradient>
+    <radialGradient id="kuning" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#FFF6A8"/><stop offset="0.6" stop-color="#FEE440"/><stop offset="1" stop-color="#D9A800"/></radialGradient>
+    <radialGradient id="oranye" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#FFC08A"/><stop offset="0.6" stop-color="#FF8A3D"/><stop offset="1" stop-color="#C4520E"/></radialGradient>
+    <radialGradient id="ungu" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#B98CFF"/><stop offset="0.6" stop-color="#7B4DE0"/><stop offset="1" stop-color="#3A1C71"/></radialGradient>
+  </defs>
+  <ellipse cx="190" cy="425" rx="120" ry="14" fill="#000" opacity="0.25"/>
+  <!-- kaki -->
+  <rect x="120" y="330" width="56" height="80" rx="22" fill="url(#ungu)"/>
+  <rect x="204" y="330" width="56" height="80" rx="22" fill="url(#ungu)"/>
+  <rect x="108" y="388" width="78" height="34" rx="16" fill="url(#kuning)"/>
+  <rect x="194" y="388" width="78" height="34" rx="16" fill="url(#kuning)"/>
+  <!-- lengan -->
+  <rect x="40" y="235" width="62" height="40" rx="20" fill="url(#oranye)" transform="rotate(-25 71 255)"/>
+  <circle cx="44" cy="222" r="28" fill="url(#kuning)"/>
+  <rect x="278" y="250" width="62" height="40" rx="20" fill="url(#oranye)" transform="rotate(20 309 270)"/>
+  <circle cx="340" cy="292" r="28" fill="url(#kuning)"/>
+  <!-- badan -->
+  <rect x="92" y="210" width="196" height="140" rx="56" fill="url(#badan)"/>
+  <ellipse cx="150" cy="240" rx="34" ry="12" fill="#ffffff" opacity="0.35"/>
+  <circle cx="190" cy="282" r="34" fill="url(#kuning)"/>
+  <path d="M190 258 L197 275 L215 276 L201 287 L206 305 L190 295 L174 305 L179 287 L165 276 L183 275 Z" fill="#F15BB5"/>
+  <!-- leher -->
+  <rect x="160" y="190" width="60" height="30" rx="10" fill="url(#ungu)"/>
+  <!-- kepala -->
+  <rect x="62" y="40" width="256" height="170" rx="78" fill="url(#helm)"/>
+  <circle cx="58" cy="125" r="30" fill="url(#kuning)"/><circle cx="58" cy="125" r="13" fill="url(#oranye)"/>
+  <circle cx="322" cy="125" r="30" fill="url(#kuning)"/><circle cx="322" cy="125" r="13" fill="url(#oranye)"/>
+  <rect x="96" y="76" width="188" height="104" rx="50" fill="url(#visor)"/>
+  <ellipse cx="148" cy="128" rx="20" ry="24" fill="#4CF2C0"/><ellipse cx="232" cy="128" rx="20" ry="24" fill="#4CF2C0"/>
+  <ellipse cx="154" cy="120" rx="7" ry="9" fill="#ffffff"/><ellipse cx="238" cy="120" rx="7" ry="9" fill="#ffffff"/>
+  <path d="M170 158 Q190 172 210 158" stroke="#4CF2C0" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M120 90 Q150 80 180 84" stroke="#ffffff" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.35"/>
+  <ellipse cx="120" cy="64" rx="30" ry="10" fill="#ffffff" opacity="0.35" transform="rotate(-15 120 64)"/>
+  <!-- antena -->
+  <rect x="184" y="10" width="12" height="36" rx="6" fill="url(#ungu)"/>
+  <path d="M190 -6 L196 6 L210 7 L199 16 L203 30 L190 22 L177 30 L181 16 L170 7 L184 6 Z" fill="url(#kuning)" transform="translate(0,6)"/>
+</svg>

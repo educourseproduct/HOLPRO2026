@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toyverse: Every Toy Has A Mission</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Caveat+Brush&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <nav class="navbar">
+    <a href="index.html" class="logo"><span class="logo-bintang">★</span>TOYVERSE</a>
+    <ul class="menu">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="#koleksi">Koleksi</a></li>
+      <li><a href="museum.html">Museum</a></li>
+      <li><a href="safezone.html">Safe Zone</a></li>
+    </ul>
+    <a href="#misi" class="btn-daftar">Ayo Main ▶</a>
+  </nav>
+
+  <div class="hitung-mundur">
+    <p>Petualangan dimulai dalam</p>
+    <h4 id="waktu">00 : 00 : 00 : 00</h4>
+  </div>
+
+  <img src="assets/kubus.svg" class="melayang kubus-1" alt="">
+  <img src="assets/kubus-biru.svg" class="melayang kubus-2" alt="">
+  <img src="assets/kubus-hijau.svg" class="melayang kubus-3" alt="">
+
+  <div class="judul-besar">
+    <p class="coretan">every toy has a mission!</p>
+    <h1>TOY<br>VERSE</h1>
+    <div class="garis-zebra"></div>
+  </div>
+
+  <img src="assets/robo-hero.svg" class="robo-hero" alt="Robo Guardian">
+
+  <div class="zona-ikon">
+    <a href="#" title="Classic Toy Zone">🧸</a>
+    <a href="#" title="Toy Action Zone">🚀</a>
+    <a href="#" title="Safe Playzone">🛡️</a>
+  </div>
+
+  <h2 class="slogan">PLAY, CODE &amp;<br>BE A <span>TOY GUARDIAN</span></h2>
+
+  <div class="kartu-statistik">
+    <div class="angka"><h3>9+</h3><p>Misi seru</p></div>
+    <img src="assets/beruang.svg" class="mini kuning" alt="">
+    <img src="assets/mobil-rc.svg" class="mini ungu" alt="">
+    <a href="#koleksi" class="panah">↘</a>
+  </div>
+</section>
+
+<!-- ================= KOLEKSI ================= -->
+<section class="koleksi" id="koleksi">
+  <img src="assets/kubus-biru.svg" class="melayang kubus-4" alt="">
+  <img src="assets/kubus.svg" class="melayang kubus-5" alt="">
+
+  <div class="judul-koleksi">
+    <p class="coretan">kenalan yuk!</p>
+    <h2>TOY SQUAD</h2>
+    <p>Setiap mainan di Toyverse punya misi. Klik tombol panah untuk mengenal anggota Toy Squad satu per satu!</p>
+  </div>
+
+  <div class="carousel">
+    <div class="kartu-toy hijau">
+      <span class="nomor">TV-01</span>
+      <div class="foto"><img src="https://images.unsplash.com/photo-1647496849038-c01510840b28?w=600&h=600&fit=crop&q=80" alt="Bebek Karet"></div>
+      <h3>Bebek Karet</h3>
+      <p>Misi: jaga suasana tetap ceria</p>
+    </div>
+    <div class="kartu-toy ungu">
+      <span class="nomor">TV-02</span>
+      <div class="foto"><img src="https://images.unsplash.com/photo-1546776230-bb86256870ce?w=600&h=600&fit=crop&q=80" alt="Robo Mini"></div>
+      <h3>Robo Mini</h3>
+      <p>Misi: belajar perintah langkah demi langkah</p>
+    </div>
+    <div class="kartu-toy kuning">
+      <span class="nomor">TV-03</span>
+      <div class="foto"><img src="https://images.unsplash.com/photo-1675713087493-ee49d38a9b01?w=600&h=600&fit=crop&q=80" alt="Boneka Beruang"></div>
+      <h3>Boneka Beruang</h3>
+      <p>Misi: jadi teman cerita, bukan teman rahasia</p>
+    </div>
+    <div class="kartu-toy biru aktif">
+      <span class="nomor">TV-04</span>
+      <div class="foto"><img src="https://images.unsplash.com/photo-1650694992711-fa7f9b204ae6?w=600&h=600&fit=crop&q=80" alt="Mobil RC"></div>
+      <h3>Mobil RC</h3>
+      <p>Misi: kendalikan, jangan dikendalikan</p>
+    </div>
+    <div class="kartu-toy pink">
+      <span class="nomor">TV-05</span>
+      <div class="foto"><img src="https://images.unsplash.com/photo-1553158399-3796bdbc82fd?w=600&h=600&fit=crop&q=80" alt="Bola Ajaib"></div>
+      <h3>Bola Ajaib</h3>
+      <p>Misi: warnai hari dengan main di luar</p>
+    </div>
+    <div class="kartu-toy oranye">
+      <span class="nomor">TV-06</span>
+      <div class="foto"><img src="https://images.unsplash.com/photo-1690719056122-56bc90404ba7?w=600&h=600&fit=crop&q=80" alt="Stik Game"></div>
+      <h3>Stik Game</h3>
+      <p>Misi: main secukupnya, istirahatkan mata</p>
+    </div>
+  </div>
+  <div class="tombol-carousel">
+    <button id="sebelum">←</button>
+    <button id="berikut">→</button>
+  </div>
+
+  <div class="kota-mainan"></div>
+</section>
+
+<!-- ================= MISI ================= -->
+<section class="misi" id="misi">
+  <div class="teks-misi">
+    <p class="coretan">tentang program</p>
+    <h2>JOURNEY<br>INTO<br>TOYVERSE</h2>
+    <p>Liburan 28 Desember 2026 – 13 Januari 2027. Bermain sambil belajar coding,
+      lalu jadilah <span>Toy Guardian</span> yang bijak di dunia digital.</p>
+
+    <div class="kotak-fitur">
+      <div class="atas-fitur"><span>Zona Petualangan</span><span id="nomor-fitur">01 / 03</span></div>
+      <h3 id="judul-fitur">CLASSIC TOY ZONE</h3>
+      <p id="isi-fitur">Mainan klasik seperti piano, puzzle, dan mobil-mobilan berubah menjadi digital.</p>
+      <div class="panah-fitur"><button id="fitur-sebelum">←</button><button id="fitur-berikut">→</button></div>
+    </div>
+  </div>
+
+  <div class="hp">
+    <div class="layar">
+      <div class="profil"><span class="avatar">🧒</span><div><b>Toy Guardian</b><small>Level 1</small></div></div>
+      <div class="statistik-hp">
+        <div><small>KOIN</small><b id="koin">0</b></div>
+        <div><small>ENERGI MATA</small><div class="bar"><div id="energi"></div></div></div>
+      </div>
+      <img src="assets/robo-hero.svg" id="robo-tap" alt="Tap robot">
+      <p id="pesan-tap">Tap robot untuk mengumpulkan koin!</p>
+    </div>
+  </div>
+</section>
+
+<footer>Dibuat oleh <b>educourse.id</b> · Toyverse Adventure HoliCamp 2026</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safe Zone | Toyverse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Caveat+Brush&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="safezone.css">
+</head>
+<body>
+
+<!-- ================= HERO SAFE ZONE ================= -->
+<section class="hero-safe">
+  <nav class="navbar">
+    <a href="index.html" class="logo"><span class="logo-bintang">★</span>TOYVERSE</a>
+    <ul class="menu">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="museum.html">Museum</a></li>
+      <li><a href="safezone.html" class="aktif-menu">Safe Zone</a></li>
+    </ul>
+    <a href="#kapsul" class="btn-daftar">Mulai Latihan ▶</a>
+  </nav>
+
+  <img src="assets/kubus-biru.svg" class="melayang kubus-s1" alt="">
+  <img src="assets/kapsul.svg" class="melayang kubus-s2" alt="">
+
+  <div class="isi-hero-safe">
+    <div class="teks-hero-safe">
+      <p class="coretan">toy guardian training!</p>
+      <h1>SAFE<br>ZONE</h1>
+      <div class="garis-zebra"></div>
+      <p class="sub">Zona terakhir di Toyverse. Kumpulkan tips aman, jawab kuis,
+        lalu dapatkan sertifikat <span>Toy Guardian</span>-mu!</p>
+      <div class="aturan">
+        <span>🔒 Jaga data pribadi</span>
+        <span>⏰ Atur waktu layar</span>
+        <span>🙋 Cerita ke orang tua</span>
+      </div>
+    </div>
+
+    <div class="perisai">
+      <img src="assets/robo-hero.svg" alt="Robo Guardian">
+    </div>
+  </div>
+</section>
+
+<!-- ================= MESIN KAPSUL ================= -->
+<section class="kapsul" id="kapsul">
+  <div class="teks-kapsul">
+    <p class="coretan">putar dan dapatkan!</p>
+    <h2>MESIN KAPSUL TIPS</h2>
+    <p>Tekan tombol PUTAR. Mesin akan memberi satu tips aman secara acak.
+      Kumpulkan semuanya!</p>
+    <p class="hitung">Kapsul terbuka: <b id="jumlah-kapsul">0</b></p>
+  </div>
+
+  <div class="mesin">
+    <div class="kubah" id="kubah">
+      <span class="bola b1"></span><span class="bola b2"></span><span class="bola b3"></span>
+      <span class="bola b4"></span><span class="bola b5"></span><span class="bola b6"></span>
+      <span class="bola b7"></span>
+    </div>
+    <div class="badan-mesin">
+      <button id="putar">PUTAR</button>
+      <div class="lubang"></div>
+    </div>
+  </div>
+
+  <div class="kertas-tips">
+    <img src="assets/kapsul.svg" alt="" id="ikon-kapsul">
+    <p id="isi-tips">Kapsulmu akan muncul di sini...</p>
+  </div>
+</section>
+
+<!-- ================= KUIS ================= -->
+<section class="kuis" id="kuis">
+  <div class="judul-kuis">
+    <p class="coretan">uji dirimu!</p>
+    <h2>KUIS TOY GUARDIAN</h2>
+    <p>Pilih jawaban yang menurutmu paling aman. Setiap soal hanya bisa dijawab sekali.</p>
+    <div class="papan-skor">Skor: <b id="skor">0</b> / 5</div>
+  </div>
+
+  <div class="daftar-soal">
+    <div class="soal">
+      <h3>1. Ada orang tak dikenal di game online menanyakan alamat rumahmu. Apa yang kamu lakukan?</h3>
+      <button class="jawaban">Memberi tahu alamatnya</button>
+      <button class="jawaban" data-benar="ya">Tidak menjawab dan lapor ke orang tua</button>
+      <p class="hasil"></p>
+    </div>
+    <div class="soal">
+      <h3>2. Muncul iklan "Kamu menang HP gratis! Klik sekarang!" Apa yang kamu lakukan?</h3>
+      <button class="jawaban" data-benar="ya">Tutup saja, itu bisa jebakan</button>
+      <button class="jawaban">Klik cepat sebelum hadiahnya habis</button>
+      <p class="hasil"></p>
+    </div>
+    <div class="soal">
+      <h3>3. Kata sandi yang paling kuat adalah...</h3>
+      <button class="jawaban">123456</button>
+      <button class="jawaban" data-benar="ya">Robo!Biru7Terbang</button>
+      <p class="hasil"></p>
+    </div>
+    <div class="soal">
+      <h3>4. Sudah main game 2 jam dan mata terasa lelah. Sebaiknya...</h3>
+      <button class="jawaban" data-benar="ya">Istirahat dan lihat benda yang jauh</button>
+      <button class="jawaban">Lanjut main sampai level selesai</button>
+      <p class="hasil"></p>
+    </div>
+    <div class="soal">
+      <h3>5. Teman mengirim foto temanmu yang lain untuk ditertawakan. Sikap Toy Guardian adalah...</h3>
+      <button class="jawaban">Ikut menyebarkan ke grup</button>
+      <button class="jawaban" data-benar="ya">Tidak menyebarkan dan mengingatkan temannya</button>
+      <p class="hasil"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERTIFIKAT ================= -->
+<section class="sertifikat-zona" id="sertifikat">
+  <div class="form-nama">
+    <p class="coretan">misi terakhir!</p>
+    <h2>AMBIL SERTIFIKATMU</h2>
+    <p>Tulis nama panggilanmu saja. Toy Guardian tidak menulis nama lengkap,
+      alamat, atau sekolah di internet!</p>
+    <div class="baris-input">
+      <input type="text" id="nama" placeholder="Nama panggilan" maxlength="20">
+      <button id="buat-sertifikat">Buat Sertifikat</button>
+    </div>
+    <p id="pesan-nama"></p>
+  </div>
+
+  <div class="sertifikat" id="kartu-sertifikat">
+    <p class="kecil">SERTIFIKAT</p>
+    <h3>TOY GUARDIAN</h3>
+    <p>diberikan kepada</p>
+    <h4 id="nama-sertifikat">.........</h4>
+    <p>karena telah menyelesaikan misi di Safe Zone Toyverse</p>
+    <div class="info-sertifikat">
+      <span>Skor kuis: <b id="skor-sertifikat">0</b> / 5</span>
+      <span>Pangkat: <b id="pangkat">Kadet</b></span>
+    </div>
+    <div class="cap">🛡️</div>
+  </div>
+</section>
+
+<div class="kota-mainan"></div>
+<footer>Dibuat oleh <b>educourse.id</b> · Toyverse Adventure HoliCamp 2026</footer>
+
+<script src="safezone.js"></script>
+</body>
+</html>

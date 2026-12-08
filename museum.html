@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Museum Toy vs Tech | Toyverse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Caveat+Brush&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="museum.css">
+</head>
+<body>
+
+<!-- ================= HERO MUSEUM ================= -->
+<section class="hero-museum">
+  <nav class="navbar">
+    <a href="index.html" class="logo"><span class="logo-bintang">★</span>TOYVERSE</a>
+    <ul class="menu">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="museum.html" class="aktif-menu">Museum</a></li>
+      <li><a href="safezone.html">Safe Zone</a></li>
+    </ul>
+    <a href="#galeri" class="btn-daftar">Masuk Museum ▶</a>
+  </nav>
+
+  <img src="assets/kubus.svg" class="melayang kubus-m1" alt="">
+  <img src="assets/kubus-hijau.svg" class="melayang kubus-m2" alt="">
+
+  <div class="isi-hero-museum">
+    <div class="teks-hero-museum">
+      <p class="coretan">dulu vs sekarang!</p>
+      <h1>MUSEUM</h1>
+      <h2>TOY <span>VS</span> TECH</h2>
+      <div class="garis-zebra"></div>
+      <p class="sub">Jalan-jalan ke museum mainan Toyverse. Bandingkan mainan klasik
+        dan mainan digital, lalu pilih jagoanmu!</p>
+    </div>
+
+    <div class="tumpukan-foto">
+      <div class="foto-miring kiri">
+        <img src="https://images.unsplash.com/photo-1535572290543-960a8046f5af?w=500&h=500&fit=crop&q=80" alt="Balok huruf">
+        <span>KLASIK</span>
+      </div>
+      <div class="lencana-vs">VS</div>
+      <div class="foto-miring kanan">
+        <img src="https://images.unsplash.com/photo-1690719056122-56bc90404ba7?w=500&h=500&fit=crop&q=80" alt="Stik game">
+        <span>DIGITAL</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="tiket">
+    <b>TIKET MASUK</b>
+    <p>Gratis untuk semua Toy Guardian</p>
+    <small>No. TV-2026</small>
+  </div>
+</section>
+
+<!-- ================= GALERI ================= -->
+<section class="galeri" id="galeri">
+  <div class="judul-galeri">
+    <p class="coretan">klik salah satu!</p>
+    <h2>GALERI MAINAN</h2>
+    <p>Pilih rak museum, lalu klik mainan untuk melihat ceritanya.</p>
+  </div>
+
+  <div class="tombol-filter">
+    <button class="filter aktif-filter" data-jenis="semua">Semua</button>
+    <button class="filter" data-jenis="klasik">🧸 Klasik</button>
+    <button class="filter" data-jenis="digital">🎮 Digital</button>
+  </div>
+
+  <div class="rak">
+    <!-- MAINAN KLASIK -->
+    <div class="item klasik hijau" data-nama="Balok Huruf" data-info="Disusun jadi menara atau kata. Melatih kreativitas dan mengenal huruf." data-tips="Bereskan setelah main supaya tidak terinjak!">
+      <img src="https://images.unsplash.com/photo-1535572290543-960a8046f5af?w=500&h=500&fit=crop&q=80" alt="Balok Huruf">
+      <h3>Balok Huruf</h3><span class="label">KLASIK</span>
+    </div>
+    <div class="item klasik kuning" data-nama="Gasing" data-info="Diputar dengan tali dan berlomba siapa yang berputar paling lama. Mainan tradisional di banyak daerah Indonesia." data-tips="Mainkan di tempat lapang, jauh dari wajah teman.">
+      <img src="https://images.unsplash.com/photo-1700161735948-ae9f18a76110?w=500&h=500&fit=crop&q=80" alt="Gasing">
+      <h3>Gasing</h3><span class="label">KLASIK</span>
+    </div>
+    <div class="item klasik biru" data-nama="Layang-layang" data-info="Terbang mengikuti angin. Seru dimainkan ramai-ramai di lapangan." data-tips="Jangan main dekat kabel listrik, ya!">
+      <img src="https://images.unsplash.com/photo-1596554817336-19fbecb23705?w=500&h=500&fit=crop&q=80" alt="Layang-layang">
+      <h3>Layang-layang</h3><span class="label">KLASIK</span>
+    </div>
+    <div class="item klasik pink" data-nama="Bola Pantai" data-info="Ringan dan empuk, cocok untuk main lempar tangkap bersama keluarga." data-tips="Pakai topi dan minum air saat main di luar.">
+      <img src="https://images.unsplash.com/photo-1498747946579-bde604cb8f44?w=500&h=500&fit=crop&q=80" alt="Bola Pantai">
+      <h3>Bola Pantai</h3><span class="label">KLASIK</span>
+    </div>
+    <div class="item klasik oranye" data-nama="Boneka Beruang" data-info="Teman peluk dan teman bermain peran. Tidak perlu baterai sama sekali!" data-tips="Boneka boleh jadi teman cerita, tapi cerita sedih tetap bagikan ke orang tua.">
+      <img src="https://images.unsplash.com/photo-1675713087493-ee49d38a9b01?w=500&h=500&fit=crop&q=80" alt="Boneka Beruang">
+      <h3>Boneka Beruang</h3><span class="label">KLASIK</span>
+    </div>
+    <div class="item klasik ungu" data-nama="Robot Kaleng" data-info="Robot zaman dulu yang bergerak dengan per putar. Leluhur robot pintar masa kini." data-tips="Putar kuncinya pelan-pelan supaya pernya tidak rusak.">
+      <img src="https://images.unsplash.com/photo-1546776230-bb86256870ce?w=500&h=500&fit=crop&q=80" alt="Robot Kaleng">
+      <h3>Robot Kaleng</h3><span class="label">KLASIK</span>
+    </div>
+
+    <!-- MAINAN DIGITAL -->
+    <div class="item digital biru" data-nama="Stik Game" data-info="Mengendalikan karakter di layar. Seru untuk main bareng teman." data-tips="Atur waktu main, istirahatkan mata setiap 20 menit.">
+      <img src="https://images.unsplash.com/photo-1690719056122-56bc90404ba7?w=500&h=500&fit=crop&q=80" alt="Stik Game">
+      <h3>Stik Game</h3><span class="label">DIGITAL</span>
+    </div>
+    <div class="item digital hijau" data-nama="Tablet" data-info="Bisa untuk menggambar, membaca, sampai belajar coding." data-tips="Jangan unduh aplikasi tanpa izin orang tua.">
+      <img src="https://images.unsplash.com/photo-1599666527768-e8cf85741436?w=500&h=500&fit=crop&q=80" alt="Tablet">
+      <h3>Tablet</h3><span class="label">DIGITAL</span>
+    </div>
+    <div class="item digital pink" data-nama="Jam Pintar" data-info="Menghitung langkah, memberi pengingat, bahkan bisa menelepon." data-tips="Jangan bagikan lokasimu ke orang yang tidak dikenal.">
+      <img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=500&h=500&fit=crop&q=80" alt="Jam Pintar">
+      <h3>Jam Pintar</h3><span class="label">DIGITAL</span>
+    </div>
+    <div class="item digital kuning" data-nama="Drone" data-info="Pesawat mini yang dikendalikan dari jauh dan bisa memotret dari atas." data-tips="Jangan memotret rumah atau orang lain tanpa izin.">
+      <img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=500&h=500&fit=crop&q=80" alt="Drone">
+      <h3>Drone</h3><span class="label">DIGITAL</span>
+    </div>
+    <div class="item digital ungu" data-nama="Kacamata VR" data-info="Membawa kita masuk ke dunia virtual seolah-olah ada di sana." data-tips="Main sambil duduk dan pastikan sekitarmu aman.">
+      <img src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?w=500&h=500&fit=crop&q=80" alt="Kacamata VR">
+      <h3>Kacamata VR</h3><span class="label">DIGITAL</span>
+    </div>
+    <div class="item digital oranye" data-nama="Speaker Pintar" data-info="Bisa diajak bicara: memutar lagu, menjawab pertanyaan, menyalakan lampu." data-tips="Speaker pintar bisa mendengar. Jangan sebut alamat atau kata sandi di dekatnya.">
+      <img src="https://images.unsplash.com/photo-1519558260268-cde7e03a0152?w=500&h=500&fit=crop&q=80" alt="Speaker Pintar">
+      <h3>Speaker Pintar</h3><span class="label">DIGITAL</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= POP-UP DETAIL ================= -->
+<div class="latar-popup" id="popup">
+  <div class="kotak-popup">
+    <button class="tutup" id="tutup">✕</button>
+    <img id="popup-foto" src="" alt="">
+    <div>
+      <span class="label" id="popup-label">KLASIK</span>
+      <h3 id="popup-nama">Nama Mainan</h3>
+      <p id="popup-info">Cerita mainan.</p>
+      <div class="kotak-tips"><b>🛡️ Tips Toy Guardian</b><p id="popup-tips">Tips aman.</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= VERSUS ================= -->
+<section class="versus">
+  <div class="teks-versus">
+    <p class="coretan">adu seru!</p>
+    <h2>KLASIK<br>VS DIGITAL</h2>
+    <p>Dua-duanya seru, asal dimainkan dengan bijak.</p>
+  </div>
+
+  <table class="tabel-versus">
+    <tr><th></th><th>🧸 Klasik</th><th>🎮 Digital</th></tr>
+    <tr><td>Cara main</td><td>Disentuh, disusun, dilempar</td><td>Lewat layar dan tombol</td></tr>
+    <tr><td>Butuh baterai?</td><td>Hampir tidak pernah</td><td>Ya, harus dicas</td></tr>
+    <tr><td>Main bareng</td><td>Bertemu langsung</td><td>Bisa dari jauh lewat internet</td></tr>
+    <tr><td>Yang perlu dijaga</td><td>Jangan sampai rusak atau hilang</td><td>Waktu main dan data pribadi</td></tr>
+  </table>
+</section>
+
+<!-- ================= VOTING ================= -->
+<section class="voting">
+  <p class="coretan">kamu tim mana?</p>
+  <h2>PILIH JAGOANMU</h2>
+  <div class="pilihan">
+    <button id="pilih-klasik" class="btn-pilih klasik-btn">🧸 Tim Klasik</button>
+    <button id="pilih-digital" class="btn-pilih digital-btn">🎮 Tim Digital</button>
+  </div>
+  <div class="bar-suara"><div id="bar-klasik"></div></div>
+  <div class="angka-suara">
+    <span id="suara-klasik">Klasik 0 suara (50%)</span>
+    <span id="suara-digital">Digital 0 suara (50%)</span>
+  </div>
+  <p id="pesan-suara">Klik salah satu tombol untuk memberi suara.</p>
+</section>
+
+<div class="kota-mainan"></div>
+<footer>Dibuat oleh <b>educourse.id</b> · Toyverse Adventure HoliCamp 2026</footer>
+
+<script src="museum.js"></script>
+</body>
+</html>
